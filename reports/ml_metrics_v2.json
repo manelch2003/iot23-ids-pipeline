@@ -1,0 +1,311 @@
+{
+    "model": "RandomForestClassifier",
+    "version": "V2",
+    "source_csv": "data\\cleaned\\iot23_full_clean.csv",
+    "total_flows": 173114,
+    "training_flows": 138454,
+    "testing_flows": 34660,
+    "test_ratio": 0.20021488729969847,
+    "training_captures": [
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-Honeypot-Capture-4-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-Honeypot-Capture-7-1/Somfy-01/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-1-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-17-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-20-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-3-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-33-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-34-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-36-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-39-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-42-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-44-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-48-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-49-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-52-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-7-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-8-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-9-1/bro/conn.log.labeled"
+    ],
+    "testing_captures": [
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-Honeypot-Capture-5-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-21-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-35-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-43-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-60-1/bro/conn.log.labeled"
+    ],
+    "split_method": "Same group split as V1",
+    "validation_method": "GroupShuffleSplit",
+    "validation_splits": 3,
+    "best_validation_f1": 0.7895677242916314,
+    "best_parameters": {
+        "classifier__n_estimators": 100,
+        "classifier__min_samples_leaf": 10,
+        "classifier__max_features": "log2",
+        "classifier__max_depth": 20,
+        "classifier__class_weight": null
+    },
+    "numeric_features": [
+        "id.orig_p",
+        "id.resp_p",
+        "duration",
+        "orig_bytes",
+        "resp_bytes",
+        "missed_bytes",
+        "orig_pkts",
+        "orig_ip_bytes",
+        "resp_pkts",
+        "resp_ip_bytes",
+        "total_bytes",
+        "total_packets",
+        "bytes_ratio",
+        "packets_ratio",
+        "bytes_per_second",
+        "packets_per_second",
+        "avg_packet_size"
+    ],
+    "categorical_features": [
+        "proto",
+        "service",
+        "conn_state"
+    ],
+    "features": [
+        "id.orig_p",
+        "id.resp_p",
+        "duration",
+        "orig_bytes",
+        "resp_bytes",
+        "missed_bytes",
+        "orig_pkts",
+        "orig_ip_bytes",
+        "resp_pkts",
+        "resp_ip_bytes",
+        "total_bytes",
+        "total_packets",
+        "bytes_ratio",
+        "packets_ratio",
+        "bytes_per_second",
+        "packets_per_second",
+        "avg_packet_size",
+        "proto",
+        "service",
+        "conn_state"
+    ],
+    "random_state": 42,
+    "accuracy": 0.6262550490478939,
+    "balanced_accuracy": 0.6396195065166831,
+    "f1_macro": 0.5802189931239692,
+    "classification_report": {
+        "Benign": {
+            "precision": 0.9834615384615385,
+            "recall": 0.28439550661772883,
+            "f1-score": 0.4412043827107238,
+            "support": 17982.0
+        },
+        "Malicious": {
+            "precision": 0.563204344874406,
+            "recall": 0.9948435064156373,
+            "f1-score": 0.7192336035372144,
+            "support": 16678.0
+        },
+        "accuracy": 0.6262550490478939,
+        "macro avg": {
+            "precision": 0.7733329416679722,
+            "recall": 0.6396195065166831,
+            "f1-score": 0.5802189931239692,
+            "support": 34660.0
+        },
+        "weighted avg": {
+            "precision": 0.7812385299604941,
+            "recall": 0.6262550490478939,
+            "f1-score": 0.574988899298843,
+            "support": 34660.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            5114,
+            12868
+        ],
+        [
+            86,
+            16592
+        ]
+    ],
+    "confusion_matrix_labels": [
+        "Benign",
+        "Malicious"
+    ],
+    "true_negatives": 5114,
+    "false_positives": 12868,
+    "false_negatives": 86,
+    "true_positives": 16592,
+    "false_positive_rate": 0.7156044933822712,
+    "false_negative_rate": 0.005156493584362634,
+    "feature_importance": [
+        {
+            "feature": "categorical__proto_tcp",
+            "importance": 0.22016721799074512
+        },
+        {
+            "feature": "categorical__proto_udp",
+            "importance": 0.19781686420864988
+        },
+        {
+            "feature": "numeric__avg_packet_size",
+            "importance": 0.0855510020240073
+        },
+        {
+            "feature": "numeric__id.resp_p",
+            "importance": 0.061473170576750814
+        },
+        {
+            "feature": "numeric__resp_ip_bytes",
+            "importance": 0.04979919381049638
+        },
+        {
+            "feature": "numeric__bytes_ratio",
+            "importance": 0.04957381781424253
+        },
+        {
+            "feature": "numeric__id.orig_p",
+            "importance": 0.04945247254951092
+        },
+        {
+            "feature": "numeric__resp_bytes",
+            "importance": 0.046710148723494285
+        },
+        {
+            "feature": "numeric__total_bytes",
+            "importance": 0.03764456080753823
+        },
+        {
+            "feature": "numeric__orig_bytes",
+            "importance": 0.03346237882148378
+        },
+        {
+            "feature": "categorical__conn_state_S0",
+            "importance": 0.022736838690215623
+        },
+        {
+            "feature": "categorical__conn_state_SF",
+            "importance": 0.021604302454103552
+        },
+        {
+            "feature": "numeric__resp_pkts",
+            "importance": 0.019429136982877158
+        },
+        {
+            "feature": "numeric__bytes_per_second",
+            "importance": 0.017444099634783095
+        },
+        {
+            "feature": "numeric__orig_ip_bytes",
+            "importance": 0.014647737533269216
+        },
+        {
+            "feature": "numeric__packets_ratio",
+            "importance": 0.013515446154731828
+        },
+        {
+            "feature": "numeric__packets_per_second",
+            "importance": 0.011206850106902623
+        },
+        {
+            "feature": "categorical__service_irc",
+            "importance": 0.010448280801191248
+        },
+        {
+            "feature": "numeric__total_packets",
+            "importance": 0.009159850505424314
+        },
+        {
+            "feature": "numeric__duration",
+            "importance": 0.007697503332196268
+        },
+        {
+            "feature": "categorical__service_Unknown",
+            "importance": 0.0067108605581977275
+        },
+        {
+            "feature": "numeric__orig_pkts",
+            "importance": 0.005107473072851226
+        },
+        {
+            "feature": "categorical__service_dns",
+            "importance": 0.0030125879054919164
+        },
+        {
+            "feature": "categorical__conn_state_REJ",
+            "importance": 0.002613675608861929
+        },
+        {
+            "feature": "categorical__proto_icmp",
+            "importance": 0.0019884522154459184
+        },
+        {
+            "feature": "categorical__conn_state_S3",
+            "importance": 0.00042085995545471924
+        },
+        {
+            "feature": "categorical__service_http",
+            "importance": 0.00027469966903206076
+        },
+        {
+            "feature": "categorical__service_ssh",
+            "importance": 0.00015263008926306816
+        },
+        {
+            "feature": "categorical__conn_state_OTH",
+            "importance": 6.654580147347101e-05
+        },
+        {
+            "feature": "categorical__conn_state_RSTR",
+            "importance": 6.0085560236241504e-05
+        },
+        {
+            "feature": "numeric__missed_bytes",
+            "importance": 4.178030000390064e-05
+        },
+        {
+            "feature": "categorical__service_dhcp",
+            "importance": 9.475741073782543e-06
+        },
+        {
+            "feature": "categorical__service_ssl",
+            "importance": 0.0
+        },
+        {
+            "feature": "categorical__conn_state_RSTO",
+            "importance": 0.0
+        },
+        {
+            "feature": "categorical__conn_state_RSTOS0",
+            "importance": 0.0
+        },
+        {
+            "feature": "categorical__conn_state_RSTRH",
+            "importance": 0.0
+        },
+        {
+            "feature": "categorical__conn_state_S1",
+            "importance": 0.0
+        },
+        {
+            "feature": "categorical__conn_state_S2",
+            "importance": 0.0
+        },
+        {
+            "feature": "categorical__conn_state_SH",
+            "importance": 0.0
+        },
+        {
+            "feature": "categorical__conn_state_SHR",
+            "importance": 0.0
+        }
+    ],
+    "training_time_seconds": 166.7485,
+    "prediction_time_seconds": 0.2911,
+    "execution_time_seconds": 174.18,
+    "model_path": "models\\random_forest_ids_v2.joblib",
+    "features_export": "data\\cleaned\\iot23_features_v2.csv"
+}

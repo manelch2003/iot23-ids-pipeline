@@ -1,0 +1,186 @@
+{
+    "dataset": "IoT-23",
+    "number_of_files": 23,
+    "processed_files": [
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-Honeypot-Capture-4-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-Honeypot-Capture-5-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-Honeypot-Capture-7-1/Somfy-01/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-1-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-17-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-20-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-21-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-3-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-33-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-34-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-35-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-36-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-39-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-42-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-43-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-44-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-48-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-49-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-52-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-60-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-7-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-8-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-9-1/bro/conn.log.labeled"
+    ],
+    "file_statistics": [
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-Honeypot-Capture-4-1/bro/conn.log.labeled",
+            "raw_rows": 452,
+            "clean_rows": 452
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-Honeypot-Capture-5-1/bro/conn.log.labeled",
+            "raw_rows": 1374,
+            "clean_rows": 1374
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-Honeypot-Capture-7-1/Somfy-01/bro/conn.log.labeled",
+            "raw_rows": 130,
+            "clean_rows": 130
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-1-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-17-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-20-1/bro/conn.log.labeled",
+            "raw_rows": 3209,
+            "clean_rows": 3209
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-21-1/bro/conn.log.labeled",
+            "raw_rows": 3286,
+            "clean_rows": 3286
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-3-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-33-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-34-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-35-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-36-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-39-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-42-1/bro/conn.log.labeled",
+            "raw_rows": 4426,
+            "clean_rows": 4426
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-43-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-44-1/bro/conn.log.labeled",
+            "raw_rows": 237,
+            "clean_rows": 237
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-48-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-49-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-52-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-60-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-7-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-8-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        },
+        {
+            "source_file": "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-9-1/bro/conn.log.labeled",
+            "raw_rows": 10000,
+            "clean_rows": 10000
+        }
+    ],
+    "max_rows_per_file": 10000,
+    "raw_rows": 173114,
+    "clean_rows": 173114,
+    "malformed_rows": 0,
+    "invalid_ip_rows": 0,
+    "unknown_label_rows": 0,
+    "dropped_duplicates_in_chunks": 0,
+    "retention_ratio": 1.0,
+    "null_counts": {
+        "ts": 0,
+        "uid": 0,
+        "id.orig_h": 0,
+        "id.orig_p": 0,
+        "id.resp_h": 0,
+        "id.resp_p": 0,
+        "proto": 0,
+        "service": 165597,
+        "duration": 101338,
+        "orig_bytes": 101338,
+        "resp_bytes": 101338,
+        "conn_state": 0,
+        "local_orig": 173114,
+        "local_resp": 173114,
+        "missed_bytes": 0,
+        "history": 570,
+        "orig_pkts": 0,
+        "orig_ip_bytes": 0,
+        "resp_pkts": 0,
+        "resp_ip_bytes": 0,
+        "tunnel_parents": 173114,
+        "label": 0,
+        "detailed_label": 36586
+    },
+    "label_distribution": {
+        "Benign": 36586,
+        "Malicious": 136528
+    },
+    "execution_time_seconds": 6.183,
+    "rows_per_second": 27998.53,
+    "output_file": "data\\cleaned\\iot23_full_clean.csv"
+}

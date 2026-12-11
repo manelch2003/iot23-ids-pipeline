@@ -1,0 +1,150 @@
+{
+    "model": "RandomForestClassifier",
+    "source_csv": "data\\cleaned\\iot23_full_clean.csv",
+    "total_flows": 173114,
+    "training_flows": 138454,
+    "testing_flows": 34660,
+    "test_ratio": 0.20021488729969847,
+    "split_method": "GroupShuffleSplit",
+    "training_captures": [
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-Honeypot-Capture-4-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-Honeypot-Capture-7-1/Somfy-01/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-1-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-17-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-20-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-3-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-33-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-34-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-36-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-39-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-42-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-44-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-48-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-49-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-52-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-7-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-8-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-9-1/bro/conn.log.labeled"
+    ],
+    "testing_captures": [
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-Honeypot-Capture-5-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-21-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-35-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-43-1/bro/conn.log.labeled",
+        "opt/Malware-Project/BigDataset/IoTScenarios/CTU-IoT-Malware-Capture-60-1/bro/conn.log.labeled"
+    ],
+    "training_label_distribution": {
+        "Malicious": 119850,
+        "Benign": 18604
+    },
+    "testing_label_distribution": {
+        "Benign": 17982,
+        "Malicious": 16678
+    },
+    "features": [
+        "id.orig_p",
+        "id.resp_p",
+        "duration",
+        "orig_bytes",
+        "resp_bytes",
+        "missed_bytes",
+        "orig_pkts",
+        "orig_ip_bytes",
+        "resp_pkts",
+        "resp_ip_bytes"
+    ],
+    "n_estimators": 100,
+    "max_depth": 20,
+    "random_state": 42,
+    "accuracy": 0.6255914598961339,
+    "balanced_accuracy": 0.6389212792758382,
+    "f1_macro": 0.5797528989260362,
+    "classification_report": {
+        "Benign": {
+            "precision": 0.9783980118524183,
+            "recall": 0.284617951284618,
+            "f1-score": 0.44095980700469567,
+            "support": 17982.0
+        },
+        "Malicious": {
+            "precision": 0.5628801522307928,
+            "recall": 0.9932246072670584,
+            "f1-score": 0.7185459908473768,
+            "support": 16678.0
+        },
+        "accuracy": 0.6255914598961339,
+        "macro avg": {
+            "precision": 0.7706390820416056,
+            "recall": 0.6389212792758382,
+            "f1-score": 0.5797528989260362,
+            "support": 34660.0
+        },
+        "weighted avg": {
+            "precision": 0.7784555172543378,
+            "recall": 0.6255914598961339,
+            "f1-score": 0.5745311392068952,
+            "support": 34660.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            5118,
+            12864
+        ],
+        [
+            113,
+            16565
+        ]
+    ],
+    "confusion_matrix_labels": [
+        "Benign",
+        "Malicious"
+    ],
+    "feature_importance": [
+        {
+            "feature": "id.orig_p",
+            "importance": 0.26574591442255946
+        },
+        {
+            "feature": "id.resp_p",
+            "importance": 0.24637618721633492
+        },
+        {
+            "feature": "orig_bytes",
+            "importance": 0.1238589451830836
+        },
+        {
+            "feature": "resp_ip_bytes",
+            "importance": 0.08752785725552423
+        },
+        {
+            "feature": "resp_pkts",
+            "importance": 0.06915300473712453
+        },
+        {
+            "feature": "resp_bytes",
+            "importance": 0.06580486252328993
+        },
+        {
+            "feature": "orig_ip_bytes",
+            "importance": 0.061529407682705185
+        },
+        {
+            "feature": "duration",
+            "importance": 0.052946820240448125
+        },
+        {
+            "feature": "orig_pkts",
+            "importance": 0.027017683376246982
+        },
+        {
+            "feature": "missed_bytes",
+            "importance": 3.931736268294038e-05
+        }
+    ],
+    "training_time_seconds": 4.2028,
+    "prediction_time_seconds": 0.1885,
+    "execution_time_seconds": 10.0255,
+    "model_path": "models\\random_forest_ids.joblib",
+    "features_export": "data\\cleaned\\iot23_features.csv"
+}

@@ -1,0 +1,104 @@
+{
+    "source_csv": "data\\cleaned\\iot23_full_clean.csv",
+    "processed_flows": 173114,
+    "total_flows_redis": 173114,
+    "label_distribution": {
+        "Benign": 36586,
+        "Malicious": 136528
+    },
+    "unique_source_ips": 441,
+    "unique_malicious_source_ips": 13,
+    "number_of_captures": 23,
+    "time_windows": 177,
+    "window_size": "1 hour",
+    "timezone": "UTC",
+    "invalid_timestamps": 0,
+    "execution_time_seconds": 1.6294,
+    "flows_per_second": 106242.34,
+    "label_query_seconds": 0.001247,
+    "total_query_seconds": 0.000669,
+    "top_10_source_ips": [
+        {
+            "ip": "192.168.1.197",
+            "count": 24421
+        },
+        {
+            "ip": "192.168.1.198",
+            "count": 19999
+        },
+        {
+            "ip": "192.168.1.195",
+            "count": 19995
+        },
+        {
+            "ip": "192.168.100.111",
+            "count": 19968
+        },
+        {
+            "ip": "192.168.100.113",
+            "count": 13282
+        },
+        {
+            "ip": "192.168.100.103",
+            "count": 12948
+        },
+        {
+            "ip": "192.168.1.194",
+            "count": 10000
+        },
+        {
+            "ip": "192.168.1.193",
+            "count": 10000
+        },
+        {
+            "ip": "192.168.1.200",
+            "count": 9999
+        },
+        {
+            "ip": "192.168.1.196",
+            "count": 9998
+        }
+    ],
+    "top_10_malicious_ips": [
+        {
+            "ip": "192.168.1.197",
+            "count": 19737
+        },
+        {
+            "ip": "192.168.100.111",
+            "count": 19340
+        },
+        {
+            "ip": "192.168.1.195",
+            "count": 17792
+        },
+        {
+            "ip": "192.168.1.198",
+            "count": 17070
+        },
+        {
+            "ip": "192.168.1.200",
+            "count": 9997
+        },
+        {
+            "ip": "192.168.1.193",
+            "count": 9994
+        },
+        {
+            "ip": "192.168.1.194",
+            "count": 9942
+        },
+        {
+            "ip": "192.168.100.108",
+            "count": 9924
+        },
+        {
+            "ip": "192.168.2.5",
+            "count": 9197
+        },
+        {
+            "ip": "192.168.100.113",
+            "count": 7907
+        }
+    ]
+}

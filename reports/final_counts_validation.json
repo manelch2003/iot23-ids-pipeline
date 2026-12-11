@@ -1,0 +1,17 @@
+{
+    "baseline": {
+        "expected": 173114,
+        "mongodb": 173114,
+        "neo4j": 173114,
+        "redis": 173114
+    },
+    "large_scale": {
+        "expected": 746662,
+        "mongodb": 746662,
+        "neo4j": 746662,
+        "redis": 746662
+    },
+    "baseline_ok": true,
+    "large_scale_ok": true,
+    "status": "PASS"
+}

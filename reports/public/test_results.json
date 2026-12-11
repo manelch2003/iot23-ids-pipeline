@@ -1,0 +1,131 @@
+{
+    "project": "IoT-23 Big Data IDS",
+    "timestamp": "2026-12-11T16:40:37.901515+00:00",
+    "dataset_flows": 173114,
+    "total_tests": 13,
+    "passed_tests": 13,
+    "failed_tests": 0,
+    "skipped_tests": 0,
+    "success_rate": 100.0,
+    "execution_time_seconds": 176.5561,
+    "results": [
+        {
+            "test": "MongoDB connection",
+            "status": "PASS",
+            "details": "MongoDB connected",
+            "execution_time_seconds": 0.037876
+        },
+        {
+            "test": "Neo4j connection",
+            "status": "PASS",
+            "details": "Neo4j connected",
+            "execution_time_seconds": 2.075536
+        },
+        {
+            "test": "Redis connection",
+            "status": "PASS",
+            "details": "Redis connected",
+            "execution_time_seconds": 2.060624
+        },
+        {
+            "test": "CSV quality",
+            "status": "PASS",
+            "details": {
+                "total_flows": 173114,
+                "unique_ids": 173114,
+                "captures": 23
+            },
+            "execution_time_seconds": 0.085046
+        },
+        {
+            "test": "Cross-system flow counts",
+            "status": "PASS",
+            "details": {
+                "csv": 173114,
+                "mongodb": 173114,
+                "neo4j": 173114,
+                "redis": 173114
+            },
+            "execution_time_seconds": 0.09649
+        },
+        {
+            "test": "MongoDB unique identifiers",
+            "status": "PASS",
+            "details": "No duplicates; unique index verified",
+            "execution_time_seconds": 0.480295
+        },
+        {
+            "test": "Shared identifiers",
+            "status": "PASS",
+            "details": {
+                "matching_ids": 173114,
+                "sha256": "9f8a12e54557ada5b6f9f41253779f1ae17d1864d9eed5bb55022599cb028597"
+            },
+            "execution_time_seconds": 13.21857
+        },
+        {
+            "test": "Neo4j graph integrity",
+            "status": "PASS",
+            "details": {
+                "invalid_flows": 0,
+                "relationships": 346228
+            },
+            "execution_time_seconds": 0.529015
+        },
+        {
+            "test": "Label distribution",
+            "status": "PASS",
+            "details": {
+                "Malicious": 136528,
+                "Benign": 36586
+            },
+            "execution_time_seconds": 0.270533
+        },
+        {
+            "test": "Data provenance",
+            "status": "PASS",
+            "details": {
+                "verified_flows": 173114,
+                "captures": 23
+            },
+            "execution_time_seconds": 15.736348
+        },
+        {
+            "test": "Redis temporal consistency",
+            "status": "PASS",
+            "details": {
+                "hourly_windows": 177,
+                "temporal_flows": 173114,
+                "invalid_timestamps": 0,
+                "timezone": "UTC"
+            },
+            "execution_time_seconds": 1.311762
+        },
+        {
+            "test": "Machine Learning validation",
+            "status": "PASS",
+            "details": {
+                "training_captures": 18,
+                "testing_captures": 5,
+                "training_flows": 138454,
+                "testing_flows": 34660,
+                "capture_overlap": 0,
+                "same_test_ids": true
+            },
+            "execution_time_seconds": 0.745753
+        },
+        {
+            "test": "Pipeline idempotence",
+            "status": "PASS",
+            "details": {
+                "mongodb_new_documents": 0,
+                "mongo_content_unchanged": true,
+                "neo4j_content_unchanged": true,
+                "neo4j_relationships_unchanged": true,
+                "redis_counters_unchanged": true,
+                "logs": "[USER_HOME]/Downloads/iot23-ids-pipeline-main/iot23-ids-pipeline-main/reports/idempotence"
+            },
+            "execution_time_seconds": 139.203136
+        }
+    ]
+}

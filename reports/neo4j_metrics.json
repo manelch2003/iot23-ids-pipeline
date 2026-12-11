@@ -1,0 +1,22 @@
+{
+    "source_csv": "data\\cleaned\\iot23_full_clean.csv",
+    "processed_flows": 173114,
+    "skipped_rows": 0,
+    "total_hosts": 109849,
+    "total_flows": 173114,
+    "total_relationships": 346228,
+    "label_distribution": [
+        {
+            "label": "Malicious",
+            "count": 136528
+        },
+        {
+            "label": "Benign",
+            "count": 36586
+        }
+    ],
+    "batch_size": 1000,
+    "limit_rows": null,
+    "execution_time_seconds": 50.7728,
+    "flows_per_second": 3409.58
+}

@@ -1,0 +1,24 @@
+{
+    "project": "IoT-23 Big Data IDS",
+    "timestamp": "2026-12-11T16:40:38.644856+00:00",
+    "status": "PASS",
+    "planned_steps": 1,
+    "executed_steps": 1,
+    "execution_time_seconds": 178.6528,
+    "results": [
+        {
+            "step": "Tests de validation",
+            "return_code": 0,
+            "execution_time_seconds": 178.6509,
+            "validation": {
+                "valid": true,
+                "total_tests": 13,
+                "passed_tests": 13,
+                "failed_tests": 0,
+                "skipped_tests": 0,
+                "fresh_report": true
+            },
+            "status": "PASS"
+        }
+    ]
+}

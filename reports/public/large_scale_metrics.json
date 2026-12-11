@@ -186,22 +186,22 @@
             "Benign": 109177,
             "Malicious": 637485
         },
-        "execution_time_seconds": 46.0794,
-        "rows_per_second": 16203.82,
+        "execution_time_seconds": 50.1014,
+        "rows_per_second": 14903.01,
         "output_file": "data/cleaned/iot23_large_clean.csv"
     },
     "status": "PASS",
     "mongodb": {
         "processed_flows": 746662,
-        "inserted_documents": 746662,
-        "existing_documents": 0,
+        "inserted_documents": 0,
+        "existing_documents": 746662,
         "total_documents": 746662,
         "label_distribution": {
             "Benign": 109177,
             "Malicious": 637485
         },
-        "execution_time_seconds": 127.5843,
-        "flows_per_second": 5852.3
+        "execution_time_seconds": 119.3161,
+        "flows_per_second": 6257.85
     },
     "neo4j": {
         "processed_flows": 746662,
@@ -212,8 +212,8 @@
             "Benign": 109177,
             "Malicious": 637485
         },
-        "execution_time_seconds": 152.3548,
-        "flows_per_second": 4900.81
+        "execution_time_seconds": 142.4465,
+        "flows_per_second": 5241.7
     },
     "redis": {
         "processed_flows": 746662,
@@ -226,13 +226,13 @@
         "number_of_captures": 23,
         "time_windows": 197,
         "invalid_timestamps": 0,
-        "execution_time_seconds": 29.8213,
-        "flows_per_second": 25037.84
+        "execution_time_seconds": 24.0994,
+        "flows_per_second": 30982.6
     },
     "validation": {
         "counts_ok": true,
         "labels_ok": true,
         "relationships_ok": true
     },
-    "execution_time_seconds": 324.4628
+    "execution_time_seconds": 300.8424
 }

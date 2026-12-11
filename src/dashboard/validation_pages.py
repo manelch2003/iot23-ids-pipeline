@@ -231,7 +231,7 @@ def show_validation_page():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     # --------------------------------------
@@ -273,7 +273,7 @@ def show_validation_page():
 
             display_df,
 
-            use_container_width=True,
+            width="stretch",
 
             hide_index=True
         )
@@ -308,7 +308,7 @@ def show_validation_page():
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
     # --------------------------------------
@@ -577,7 +577,7 @@ def show_scalability_page():
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
     # --------------------------------------
@@ -655,7 +655,7 @@ def show_scalability_page():
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
     # --------------------------------------
@@ -872,14 +872,14 @@ def show_scalability_page():
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
         st.dataframe(
 
             performance.round(4),
 
-            use_container_width=True,
+            width="stretch",
 
             hide_index=True
         )
@@ -956,7 +956,7 @@ def show_scalability_page():
 
         st.plotly_chart(
             fig,
-            use_container_width=True
+            width="stretch"
         )
 
     # --------------------------------------
@@ -1046,7 +1046,7 @@ def show_scalability_page():
 
             summary,
 
-            use_container_width=True,
+            width="stretch",
 
             hide_index=True
         )
@@ -1099,7 +1099,7 @@ def show_scalability_page():
 
                     fig,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
         st.download_button(

@@ -89,6 +89,45 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
+# IOT23 RESPONSIVE DASHBOARD
+st.markdown(
+    """
+    <style>
+
+    [data-testid="stMainBlockContainer"] {
+        max-width: 100%;
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: clamp(1rem, 1.7vw, 1.8rem)
+            !important;
+    }
+
+    [data-testid="stMetricValue"] div {
+        white-space: normal !important;
+        overflow: visible !important;
+        text-overflow: clip !important;
+        overflow-wrap: anywhere;
+    }
+
+    [data-testid="stMetricLabel"] {
+        white-space: normal !important;
+    }
+
+    [data-testid="stMetricLabel"] p {
+        white-space: normal !important;
+        overflow-wrap: anywhere;
+        font-size: 0.9rem !important;
+    }
+
+    </style>
+    """,
+    unsafe_allow_html=True
+)
+
+
 st.markdown(
     """
     <style>
@@ -246,7 +285,7 @@ def label_chart(distribution, title):
 
         fig,
 
-        use_container_width=True
+        width="stretch"
     )
 
 
@@ -871,7 +910,7 @@ def show_mongodb():
 
                 fig,
 
-                use_container_width=True
+                width="stretch"
             )
 
         st.subheader(
@@ -929,7 +968,7 @@ def show_mongodb():
 
                 frame,
 
-                use_container_width=True,
+                width="stretch",
 
                 hide_index=True
             )
@@ -1232,7 +1271,7 @@ def show_neo4j():
 
                 pd.DataFrame(rows),
 
-                use_container_width=True,
+                width="stretch",
 
                 hide_index=True
             )
@@ -1283,7 +1322,7 @@ def show_neo4j():
 
                 fig,
 
-                use_container_width=True
+                width="stretch"
             )
 
         with st.expander(
@@ -1471,14 +1510,14 @@ def show_redis():
 
                 fig,
 
-                use_container_width=True
+                width="stretch"
             )
 
             st.dataframe(
 
                 frame,
 
-                use_container_width=True,
+                width="stretch",
 
                 hide_index=True
             )
@@ -1529,7 +1568,7 @@ def show_redis():
 
                 fig,
 
-                use_container_width=True
+                width="stretch"
             )
 
         st.subheader(
@@ -1574,7 +1613,7 @@ def show_redis():
 
                 fig,
 
-                use_container_width=True
+                width="stretch"
             )
 
         st.info(
@@ -1794,7 +1833,7 @@ def show_machine_learning():
 
             fig,
 
-            use_container_width=True
+            width="stretch"
         )
 
         if (
@@ -1876,7 +1915,7 @@ def show_machine_learning():
                     table_rows
                 ).round(4),
 
-                use_container_width=True,
+                width="stretch",
 
                 hide_index=True
             )
@@ -1966,7 +2005,7 @@ def show_machine_learning():
 
             predictions,
 
-            use_container_width=True,
+            width="stretch",
 
             hide_index=True
         )
@@ -2147,7 +2186,7 @@ def show_comparison():
 
             fig,
 
-            use_container_width=True
+            width="stretch"
         )
 
         display = comparison.copy()
@@ -2175,7 +2214,7 @@ def show_comparison():
 
             display,
 
-            use_container_width=True,
+            width="stretch",
 
             hide_index=True
         )
@@ -2234,7 +2273,7 @@ def show_comparison():
 
                     fig,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
     st.subheader(
@@ -2303,7 +2342,7 @@ def show_comparison():
 
             fig,
 
-            use_container_width=True
+            width="stretch"
         )
 
         columns = st.columns(2)
@@ -2603,14 +2642,14 @@ def show_quality():
 
             fig,
 
-            use_container_width=True
+            width="stretch"
         )
 
         st.dataframe(
 
             null_frame,
 
-            use_container_width=True,
+            width="stretch",
 
             hide_index=True
         )
@@ -2632,7 +2671,7 @@ def show_quality():
 
             pd.DataFrame(statistics),
 
-            use_container_width=True,
+            width="stretch",
 
             hide_index=True
         )
@@ -2796,14 +2835,14 @@ def show_benchmarks():
 
             fig,
 
-            use_container_width=True
+            width="stretch"
         )
 
         st.dataframe(
 
             frame.round(4),
 
-            use_container_width=True,
+            width="stretch",
 
             hide_index=True
         )
@@ -3030,7 +3069,7 @@ def show_benchmarks():
 
             summary.round(4),
 
-            use_container_width=True,
+            width="stretch",
 
             hide_index=True
         )
@@ -3102,7 +3141,7 @@ def show_benchmarks():
 
                     fig,
 
-                    use_container_width=True
+                    width="stretch"
                 )
 
         with st.expander(
@@ -3114,7 +3153,7 @@ def show_benchmarks():
 
                 valid,
 
-                use_container_width=True,
+                width="stretch",
 
                 hide_index=True
             )
@@ -3229,7 +3268,7 @@ with st.sidebar:
 
         "Actualiser les connexions",
 
-        use_container_width=True
+        width="stretch"
     ):
 
         st.rerun()

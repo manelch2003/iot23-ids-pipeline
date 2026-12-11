@@ -21,7 +21,7 @@ services:
     environment:
       NEO4J_AUTH: "${NEO4J_USER:?NEO4J_USER requis}/${NEO4J_PASSWORD:?NEO4J_PASSWORD requis}"
     volumes:
-      - neo4j_data:/data
+      - neo4j_data_v2:/data
     restart: unless-stopped
 
   redis:
@@ -39,5 +39,5 @@ services:
 
 volumes:
   mongo_data_v2:
-  neo4j_data:
+  neo4j_data_v2:
   redis_data:

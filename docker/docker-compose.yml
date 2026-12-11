@@ -1,0 +1,43 @@
+
+services:
+  mongodb:
+    image: mongo:7
+    container_name: iot23_mongo
+    ports:
+      - "127.0.0.1:27018:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: "${MONGO_USER:?MONGO_USER requis}"
+      MONGO_INITDB_ROOT_PASSWORD: "${MONGO_PASSWORD:?MONGO_PASSWORD requis}"
+    volumes:
+      - mongo_data_v2:/data/db
+    restart: unless-stopped
+
+  neo4j:
+    image: neo4j:5
+    container_name: iot23_neo4j
+    ports:
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    environment:
+      NEO4J_AUTH: "${NEO4J_USER:?NEO4J_USER requis}/${NEO4J_PASSWORD:?NEO4J_PASSWORD requis}"
+    volumes:
+      - neo4j_data:/data
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: iot23_redis
+    ports:
+      - "127.0.0.1:6379:6379"
+    command:
+      - redis-server
+      - --requirepass
+      - "${REDIS_PASSWORD:?REDIS_PASSWORD requis}"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+
+volumes:
+  mongo_data_v2:
+  neo4j_data:
+  redis_data:

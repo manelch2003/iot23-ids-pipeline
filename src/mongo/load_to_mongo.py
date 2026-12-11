@@ -1,4 +1,11 @@
 
+# IOT23_ENV_CONFIGURATION
+import os as _config_os
+from pathlib import Path as _ConfigPath
+from dotenv import load_dotenv as _load_dotenv
+_load_dotenv(_ConfigPath(__file__).resolve().parents[2] / '.env')
+
+
 import os
 import json
 import time
@@ -10,7 +17,7 @@ from pymongo import MongoClient, ASCENDING, UpdateOne
 
 def load_csv_to_mongo(
     csv_path: Path,
-    mongo_uri: str = "mongodb://admin:secretpassword@localhost:27018/?authSource=admin",
+    mongo_uri: str = _config_os.environ['MONGO_URI'],
     db_name: str = "iot23_db",
     collection_name: str = "network_flows",
     batch_size: int = 5000,
@@ -155,10 +162,7 @@ if __name__ == "__main__":
         "data/cleaned/iot23_full_clean.csv"
     )
 
-    uri = os.getenv(
-        "MONGO_URI",
-        "mongodb://admin:secretpassword@localhost:27018/?authSource=admin"
-    )
+    uri = _config_os.environ['MONGO_URI']
 
     load_csv_to_mongo(
         cleaned_file,

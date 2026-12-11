@@ -1,4 +1,11 @@
 
+# IOT23_ENV_CONFIGURATION
+import os as _config_os
+from pathlib import Path as _ConfigPath
+from dotenv import load_dotenv as _load_dotenv
+_load_dotenv(_ConfigPath(__file__).resolve().parents[2] / '.env')
+
+
 import os
 import json
 import time
@@ -33,10 +40,7 @@ DATA = ROOT / "data" / "cleaned"
 
 MODELS = ROOT / "models"
 
-MONGO_URI = os.getenv(
-    "MONGO_URI",
-    "mongodb://admin:secretpassword@localhost:27018/?authSource=admin"
-)
+MONGO_URI = _config_os.environ['MONGO_URI']
 
 NEO4J_URI = os.getenv(
     "NEO4J_URI",
@@ -48,10 +52,7 @@ NEO4J_USER = os.getenv(
     "neo4j"
 )
 
-NEO4J_PASSWORD = os.getenv(
-    "NEO4J_PASSWORD",
-    "secretpassword"
-)
+NEO4J_PASSWORD = _config_os.environ['NEO4J_PASSWORD']
 
 REDIS_HOST = os.getenv(
     "REDIS_HOST",
@@ -283,6 +284,7 @@ def get_redis():
 
     return redis.Redis(
 
+        password=_config_os.environ["REDIS_PASSWORD"],
         host=REDIS_HOST,
 
         port=REDIS_PORT,

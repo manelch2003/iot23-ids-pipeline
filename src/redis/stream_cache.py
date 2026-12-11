@@ -1,4 +1,11 @@
 
+# IOT23_ENV_CONFIGURATION
+import os as _config_os
+from pathlib import Path as _ConfigPath
+from dotenv import load_dotenv as _load_dotenv
+_load_dotenv(_ConfigPath(__file__).resolve().parents[2] / '.env')
+
+
 import os
 import json
 import time
@@ -49,6 +56,7 @@ def stream_to_redis(
     capture_counts = Counter()
 
     r = redis.Redis(
+        password=_config_os.environ["REDIS_PASSWORD"],
         host=host,
         port=port,
         db=0,

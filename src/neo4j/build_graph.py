@@ -1,4 +1,11 @@
 
+# IOT23_ENV_CONFIGURATION
+import os as _config_os
+from pathlib import Path as _ConfigPath
+from dotenv import load_dotenv as _load_dotenv
+_load_dotenv(_ConfigPath(__file__).resolve().parents[2] / '.env')
+
+
 import os
 import json
 import time
@@ -12,7 +19,7 @@ def build_communication_graph(
     csv_path: Path,
     uri: str = "bolt://localhost:7687",
     user: str = "neo4j",
-    password: str = "secretpassword",
+    password: str = _config_os.environ['NEO4J_PASSWORD'],
     batch_size: int = 1000,
     limit_rows: int | None = None,
 ) -> None:
@@ -232,10 +239,7 @@ if __name__ == "__main__":
             "NEO4J_USER",
             "neo4j"
         ),
-        password=os.getenv(
-            "NEO4J_PASSWORD",
-            "secretpassword"
-        ),
+        password=_config_os.environ['NEO4J_PASSWORD'],
         batch_size=1000,
         limit_rows=None,
     )

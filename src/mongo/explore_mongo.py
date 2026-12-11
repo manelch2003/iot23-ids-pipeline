@@ -1,4 +1,11 @@
-﻿
+
+# IOT23_ENV_CONFIGURATION
+import os as _config_os
+from pathlib import Path as _ConfigPath
+from dotenv import load_dotenv as _load_dotenv
+_load_dotenv(_ConfigPath(__file__).resolve().parents[2] / '.env')
+
+
 import os
 import json
 import time
@@ -7,7 +14,7 @@ from pymongo import MongoClient
 
 
 def explore_mongo(
-    mongo_uri: str = "mongodb://admin:secretpassword@localhost:27018/?authSource=admin",
+    mongo_uri: str = _config_os.environ['MONGO_URI'],
     db_name: str = "iot23_db",
     collection_name: str = "network_flows",
 ) -> None:
@@ -115,9 +122,6 @@ def explore_mongo(
 
 if __name__ == "__main__":
 
-    uri = os.getenv(
-        "MONGO_URI",
-        "mongodb://admin:secretpassword@localhost:27018/?authSource=admin"
-    )
+    uri = _config_os.environ['MONGO_URI']
 
     explore_mongo(mongo_uri=uri)

@@ -142,9 +142,9 @@
             "importance": 3.931736268294038e-05
         }
     ],
-    "training_time_seconds": 4.2028,
-    "prediction_time_seconds": 0.1885,
-    "execution_time_seconds": 10.0255,
+    "training_time_seconds": 9.7397,
+    "prediction_time_seconds": 0.3118,
+    "execution_time_seconds": 59.35,
     "model_path": "models\\random_forest_ids.joblib",
     "features_export": "data\\cleaned\\iot23_features.csv"
 }

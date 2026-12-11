@@ -180,7 +180,7 @@
         "Benign": 36586,
         "Malicious": 136528
     },
-    "execution_time_seconds": 6.183,
-    "rows_per_second": 27998.53,
+    "execution_time_seconds": 12.2765,
+    "rows_per_second": 14101.21,
     "output_file": "data\\cleaned\\iot23_full_clean.csv"
 }

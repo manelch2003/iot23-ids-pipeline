@@ -17,6 +17,6 @@
     ],
     "batch_size": 1000,
     "limit_rows": null,
-    "execution_time_seconds": 50.7728,
-    "flows_per_second": 3409.58
+    "execution_time_seconds": 77.3177,
+    "flows_per_second": 2238.99
 }

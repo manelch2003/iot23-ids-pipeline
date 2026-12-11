@@ -13,10 +13,10 @@
     "window_size": "1 hour",
     "timezone": "UTC",
     "invalid_timestamps": 0,
-    "execution_time_seconds": 1.6294,
-    "flows_per_second": 106242.34,
-    "label_query_seconds": 0.001247,
-    "total_query_seconds": 0.000669,
+    "execution_time_seconds": 6.7301,
+    "flows_per_second": 25722.46,
+    "label_query_seconds": 0.002532,
+    "total_query_seconds": 0.00137,
     "top_10_source_ips": [
         {
             "ip": "192.168.1.197",

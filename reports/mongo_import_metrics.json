@@ -3,10 +3,10 @@
     "collection": "network_flows",
     "source_csv": "data\\cleaned\\iot23_full_clean.csv",
     "processed_flows": 173114,
-    "inserted_documents": 173114,
-    "existing_documents": 0,
+    "inserted_documents": 0,
+    "existing_documents": 173114,
     "total_documents": 173114,
     "batch_size": 5000,
-    "execution_time_seconds": 25.5912,
-    "rows_per_second": 6764.58
+    "execution_time_seconds": 32.6727,
+    "rows_per_second": 5298.42
 }

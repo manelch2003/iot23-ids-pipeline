@@ -1,15 +1,70 @@
 {
     "project": "IoT-23 Big Data IDS",
-    "timestamp": "2026-12-11T16:40:38.644856+00:00",
+    "timestamp": "2026-12-11T17:40:14.272766+00:00",
     "status": "PASS",
-    "planned_steps": 1,
-    "executed_steps": 1,
-    "execution_time_seconds": 178.6528,
+    "planned_steps": 10,
+    "executed_steps": 10,
+    "execution_time_seconds": 939.6996,
     "results": [
+        {
+            "step": "Nettoyage baseline",
+            "return_code": 0,
+            "execution_time_seconds": 13.8712,
+            "status": "PASS"
+        },
+        {
+            "step": "Nettoyage grande echelle",
+            "return_code": 0,
+            "execution_time_seconds": 51.1411,
+            "status": "PASS"
+        },
+        {
+            "step": "Importation MongoDB",
+            "return_code": 0,
+            "execution_time_seconds": 34.4459,
+            "status": "PASS"
+        },
+        {
+            "step": "Exploration MongoDB",
+            "return_code": 0,
+            "execution_time_seconds": 2.9792,
+            "status": "PASS"
+        },
+        {
+            "step": "Construction Neo4j",
+            "return_code": 0,
+            "execution_time_seconds": 79.7878,
+            "status": "PASS"
+        },
+        {
+            "step": "Statistiques Redis",
+            "return_code": 0,
+            "execution_time_seconds": 9.5764,
+            "status": "PASS"
+        },
+        {
+            "step": "Machine Learning V1",
+            "return_code": 0,
+            "execution_time_seconds": 68.7202,
+            "status": "PASS"
+        },
+        {
+            "step": "Machine Learning V2",
+            "return_code": 0,
+            "execution_time_seconds": 196.6473,
+            "status": "PASS"
+        },
+        {
+            "step": "Experience grande echelle",
+            "return_code": 0,
+            "execution_time_seconds": 302.784,
+            "large_scale_validation": true,
+            "status": "PASS"
+        },
         {
             "step": "Tests de validation",
             "return_code": 0,
-            "execution_time_seconds": 178.6509,
+            "execution_time_seconds": 179.7224,
             "validation": {
                 "valid": true,
                 "total_tests": 13,

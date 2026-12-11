@@ -1,0 +1,46 @@
+{
+    "timestamp": "2026-12-11T18:19:41.332600",
+    "system": "Neo4j",
+    "environment": "isolated_restore",
+    "total_tests": 6,
+    "passed_tests": 6,
+    "status": "PASS",
+    "results": [
+        {
+            "test": "baseline_flows",
+            "expected": 173114,
+            "actual": 173114,
+            "passed": true
+        },
+        {
+            "test": "baseline_hosts",
+            "expected": 109849,
+            "actual": 109849,
+            "passed": true
+        },
+        {
+            "test": "baseline_relationships",
+            "expected": 346228,
+            "actual": 346228,
+            "passed": true
+        },
+        {
+            "test": "large_flows",
+            "expected": 746662,
+            "actual": 746662,
+            "passed": true
+        },
+        {
+            "test": "large_hosts",
+            "expected": 549345,
+            "actual": 549345,
+            "passed": true
+        },
+        {
+            "test": "large_relationships",
+            "expected": 1493324,
+            "actual": 1493324,
+            "passed": true
+        }
+    ]
+}
